@@ -1,9 +1,160 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Luna y Papel, papelería creativa y regalos"><title>Luna y Papel | Papelería creativa</title><link rel="stylesheet" href="css/estilos.css"><script src="js/app.js" defer></script></head>
-<body><header class="header"><div class="marca"><span class="marca-icon">✷</span> LUNA <span>Y PAPEL</span></div><p>Pequeños detalles, grandes ideas.</p></header>
-<nav aria-label="Navegación"><a href="#inicio">Inicio</a><a href="#coleccion">Colección</a><a href="#packs">Packs</a><a href="#contacto">Contacto</a></nav><main>
-<section id="inicio" class="hero"><div class="hero-content"><p class="eyebrow">PAPELERÍA PARA SOÑADORES</p><h1>Ideas bonitas,<br><span>en papel.</span></h1><p>Cuadernos, accesorios y regalos para dar un toque creativo a tus días.</p><a class="boton" href="#coleccion">Explora la tienda ↗</a></div><div class="hero-art"><div class="circle"></div><div class="art-label">CREA · ESCRIBE<br>· IMAGINA</div><div class="spark">✦</div></div></section>
-<section id="coleccion"><div class="section-head"><div><p class="eyebrow">HECHO PARA INSPIRARTE</p><h2>Nuestra colección</h2></div><p class="section-desc">Objetos sencillos y especiales para organizarte, crear y regalar.</p></div><div class="tarjetas">
-<article class="tarjeta"><div class="icon">▤</div><h3>Cuadernos</h3><p>Libretas de distintos tamaños para apuntar ideas, planes y pensamientos.</p><span class="tag">ESCRIBE</span></article><article class="tarjeta"><div class="icon">✿</div><h3>Stickers</h3><p>Adhesivos coloridos para personalizar agendas, cartas y cualquier rincón.</p><span class="tag">DECORA</span></article><article class="tarjeta"><div class="icon">✉</div><h3>Postales</h3><p>Ilustraciones y mensajes para compartir momentos con quienes quieres.</p><span class="tag">REGALA</span></article></div></section>
-<section id="packs" class="tarifas"><div class="section-head"><div><p class="eyebrow">COMBOS CON ENCANTO</p><h2>Packs creativos</h2></div><p class="section-desc">Una selección de nuestros favoritos para empezar o sorprender.</p></div><div class="planes"><article class="plan"><h3>Pack Apuntes</h3><p>Lo esencial para tus ideas.</p><div class="precio">12 €</div><ul><li>Cuaderno A5</li><li>Set de 3 lápices</li></ul><a href="#contacto" class="boton boton-sec">Me interesa</a></article><article class="plan destacado"><div class="popular">FAVORITO</div><h3>Pack Creativo</h3><p>Un poco de color y diversión.</p><div class="precio">18 €</div><ul><li>Cuaderno ilustrado</li><li>Stickers y washi tape</li><li>Bolígrafo especial</li></ul><a href="#contacto" class="boton">Me interesa</a></article><article class="plan"><h3>Pack Regalo</h3><p>Un detalle listo para regalar.</p><div class="precio">24 €</div><ul><li>Postal ilustrada</li><li>Libreta premium</li><li>Envoltorio bonito</li></ul><a href="#contacto" class="boton boton-sec">Me interesa</a></article></div></section>
-<section id="contacto" class="contacto"><div><p class="eyebrow">¿BUSCAS ALGO ESPECIAL?</p><h2>Cuéntanos tu idea.</h2><p>Escríbenos y te ayudaremos a encontrar el detalle perfecto o preparar tu pedido.</p></div><form id="formulario-contacto"><label for="nombre">Nombre</label><input id="nombre" name="nombre" placeholder="Tu nombre" required><label for="email">Correo electrónico</label><input type="email" id="email" name="email" placeholder="nombre@email.com" required><label for="producto">¿Qué te interesa?</label><select id="producto" name="producto"><option>Cuadernos</option><option>Stickers</option><option>Postales</option><option>Packs creativos</option></select><button type="submit">Enviar consulta ↗</button><p id="mensaje" role="status" aria-live="polite"></p></form></section></main><footer><div class="marca">LUNA <span>Y PAPEL</span></div><p>Pequeños detalles, grandes ideas.</p><small>© 2026 Luna y Papel · Proyecto educativo</small></footer></body></html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Luna y Papel, papelería creativa y regalos" />
+    <title>Luna y Papel | Papelería creativa</title>
+    <link rel="stylesheet" href="css/estilos.css" />
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="marca">
+        <span class="marca-icon">✷</span> LUNA <span>Y PAPEL</span>
+      </div>
+      <p>Pequeños detalles, grandes ideas.</p>
+    </header>
+
+    <nav aria-label="Navegación">
+      <a href="#inicio">Inicio</a>
+      <a href="#coleccion">Colección</a>
+      <a href="#packs">Packs</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main>
+      <section id="inicio" class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">PAPELERÍA PARA SOÑADORES</p>
+          <h1>Ideas bonitas,<br /><span>en papel.</span></h1>
+          <p>Cuadernos, accesorios y regalos para dar un toque creativo a tus días.</p>
+          <a class="boton" href="#coleccion">Explora la tienda ↗</a>
+        </div>
+        <div class="hero-art">
+          <div class="circle"></div>
+          <div class="art-label">CREA · ESCRIBE<br />· IMAGINA</div>
+          <div class="spark">✦</div>
+        </div>
+      </section>
+
+      <section id="coleccion">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">HECHO PARA INSPIRARTE</p>
+            <h2>Nuestra colección</h2>
+          </div>
+          <p class="section-desc">
+            Objetos sencillos y especiales para organizarte, crear y regalar.
+          </p>
+        </div>
+
+        <div class="tarjetas">
+          <article class="tarjeta">
+            <div class="icon">▤</div>
+            <h3>Cuadernos</h3>
+            <p>Libretas de distintos tamaños para apuntar ideas, planes y pensamientos.</p>
+            <span class="tag">ESCRIBE</span>
+          </article>
+          <article class="tarjeta">
+            <div class="icon">✿</div>
+            <h3>Stickers</h3>
+            <p>Adhesivos coloridos para personalizar agendas, cartas y cualquier rincón.</p>
+            <span class="tag">DECORA</span>
+          </article>
+          <article class="tarjeta">
+            <div class="icon">✉</div>
+            <h3>Postales</h3>
+            <p>Ilustraciones y mensajes para compartir momentos con quienes quieres.</p>
+            <span class="tag">REGALA</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="packs" class="tarifas">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">COMBOS CON ENCANTO</p>
+            <h2>Packs creativos</h2>
+          </div>
+          <p class="section-desc">
+            Una selección de nuestros favoritos para empezar o sorprender.
+          </p>
+        </div>
+
+        <div class="planes">
+          <article class="plan">
+            <h3>Pack Apuntes</h3>
+            <p>Lo esencial para tus ideas.</p>
+            <div class="precio">12 €</div>
+            <ul>
+              <li>Cuaderno A5</li>
+              <li>Set de 3 lápices</li>
+            </ul>
+            <a href="#contacto" class="boton boton-sec">Me interesa</a>
+          </article>
+
+          <article class="plan destacado">
+            <div class="popular">FAVORITO</div>
+            <h3>Pack Creativo</h3>
+            <p>Un poco de color y diversión.</p>
+            <div class="precio">18 €</div>
+            <ul>
+              <li>Cuaderno ilustrado</li>
+              <li>Stickers y washi tape</li>
+              <li>Bolígrafo especial</li>
+            </ul>
+            <a href="#contacto" class="boton">Me interesa</a>
+          </article>
+
+          <article class="plan">
+            <h3>Pack Regalo</h3>
+            <p>Un detalle listo para regalar.</p>
+            <div class="precio">24 €</div>
+            <ul>
+              <li>Postal ilustrada</li>
+              <li>Libreta premium</li>
+              <li>Envoltorio bonito</li>
+            </ul>
+            <a href="#contacto" class="boton boton-sec">Me interesa</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contacto" class="contacto">
+        <div>
+          <p class="eyebrow">¿BUSCAS ALGO ESPECIAL?</p>
+          <h2>Cuéntanos tu idea.</h2>
+          <p>
+            Escríbenos y te ayudaremos a encontrar el detalle perfecto o preparar tu pedido.
+          </p>
+        </div>
+
+        <form id="formulario-contacto">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" placeholder="Tu nombre" required />
+
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="nombre@email.com" required />
+
+          <label for="producto">¿Qué te interesa?</label>
+          <select id="producto" name="producto">
+            <option>Cuadernos</option>
+            <option>Stickers</option>
+            <option>Postales</option>
+            <option>Packs creativos</option>
+          </select>
+
+          <button type="submit">Enviar consulta ↗</button>
+          <p id="mensaje" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <div class="marca">LUNA <span>Y PAPEL</span></div>
+      <p>Pequeños detalles, grandes ideas.</p>
+      <small>© 2026 Luna y Papel · Proyecto educativo</small>
+    </footer>
+  </body>
+</html>
